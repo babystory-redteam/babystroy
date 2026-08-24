@@ -1,0 +1,197 @@
+{
+  "site": {
+    "titleSuffix": "CV",
+    "favicon": "assets/profile.jpg"
+  },
+  "nav": [
+    { "id": "about", "label": { "ko": "소개", "en": "About" } },
+    { "id": "education", "label": { "ko": "학력", "en": "Education" } },
+    { "id": "career", "label": { "ko": "경력", "en": "Career" } },
+    { "id": "projects", "label": { "ko": "프로젝트", "en": "Projects" } },
+    { "id": "publications", "label": { "ko": "논문/특허", "en": "Publications" } },
+    { "id": "awards", "label": { "ko": "수상", "en": "Awards" } },
+    { "id": "skills", "label": { "ko": "스킬", "en": "Skills" } }
+  ],
+  "profile": {
+    "photo": "assets/profile.jpg",
+    "name": { "ko": "황부현", "en": "Boohyun Hwang" },
+    "namePostfix": { "ko": "박사", "en": "Ph.D." },
+    "badges": [
+      { "ko": "프로젝트 엔지니어링 & 컨설팅", "en": "Project Engineering & Consulting" },
+      { "ko": "요구공학", "en": "Requirements Engineering" },
+      { "ko": "PMS 개발", "en": "PMS Development" }
+    ],
+    "details": {
+      "birthDate": { "label": { "ko": "생년월일", "en": "Date of Birth" }, "value": "1988.04.12" },
+      "address": { "label": { "ko": "주소", "en": "Address" }, "value": { "ko": "서울특별시 강남구", "en": "Gangnam-gu, Seoul" } },
+      "militaryService": { "label": { "ko": "병역", "en": "Military Service" }, "value": { "ko": "군필 (육군 병장 만기전역)", "en": "Completed (ROK Army, Sergeant, Honorable Discharge)" } }
+    },
+    "contact": {
+      "email": { "label": { "ko": "이메일", "en": "Email" }, "value": "hwang.boohyun@gmail.com" },
+      "mobile": { "label": { "ko": "모바일", "en": "Mobile" }, "value": "010-1234-5678" }
+    },
+    "affiliation": { "label": { "ko": "현재 소속", "en": "Current Affiliation" }, "value": { "ko": "솔루션링크 (SOLUTIONLINK)", "en": "SOLUTIONLINK" } },
+    "social": [
+      { "type": "github", "label": "GitHub", "url": "https://github.com/boohyun-hwang" },
+      { "type": "linkedin", "label": "LinkedIn", "url": "https://www.linkedin.com/in/boohyun-hwang" },
+      { "type": "email", "label": "Email", "url": "mailto:hwang.boohyun@gmail.com" }
+    ]
+  },
+  "introduction": {
+    "ko": "소프트웨어공학을 전공하고 10년 이상 요구공학과 프로젝트 엔지니어링 영역에서 컨설팅과 시스템 개발을 병행해 왔습니다. 다수의 공공·민간 SW 사업에서 요구사항 분석부터 추적성 관리, 리스크 진단까지 전 과정을 설계했으며, 현재는 솔루션링크에서 프로젝트 관리 시스템(PMS) 개발을 리드하며 현장의 문제를 데이터와 프로세스로 풀어내는 일에 집중하고 있습니다.",
+    "en": "With a background in Software Engineering and over a decade of experience spanning requirements engineering and project engineering, I have led consulting and system development in parallel across numerous public and private-sector software programs — from requirements analysis and traceability management to risk diagnostics. I currently lead Project Management System (PMS) development at SOLUTIONLINK, focused on turning field problems into data-driven processes."
+  },
+  "education": [
+    {
+      "degree": { "ko": "박사", "en": "Ph.D." },
+      "school": { "ko": "한빛대학교 대학원", "en": "Hanbit University, Graduate School" },
+      "major": { "ko": "컴퓨터공학과 (소프트웨어공학 전공)", "en": "Dept. of Computer Science (Software Engineering)" },
+      "year": "2016",
+      "gpa": "4.3 / 4.5"
+    },
+    {
+      "degree": { "ko": "석사", "en": "M.S." },
+      "school": { "ko": "한빛대학교 대학원", "en": "Hanbit University, Graduate School" },
+      "major": { "ko": "전산학과", "en": "Dept. of Computer Science" },
+      "year": "2011",
+      "gpa": "4.2 / 4.5"
+    },
+    {
+      "degree": { "ko": "학사", "en": "B.S." },
+      "school": { "ko": "대한공과대학교", "en": "Daehan Institute of Technology" },
+      "major": { "ko": "전산학부 (소프트웨어공학전공)", "en": "School of Computer Science (Software Engineering Track)" },
+      "year": "2009",
+      "gpa": "3.9 / 4.5"
+    }
+  ],
+  "career": [
+    {
+      "period": { "start": "2022.03", "end": null },
+      "org": { "ko": "솔루션링크 (SOLUTIONLINK)", "en": "SOLUTIONLINK" },
+      "description": {
+        "ko": "책임연구원 · 요구공학 기반 프로젝트 컨설팅 수행 및 프로젝트 관리 시스템(PMS) 설계·개발 총괄",
+        "en": "Principal Researcher · Leading requirements-engineering-based project consulting and the design/development of an in-house Project Management System (PMS)"
+      }
+    },
+    {
+      "period": { "start": "2018.06", "end": "2022.02" },
+      "org": { "ko": "서한소프트", "en": "Seohan Soft" },
+      "description": {
+        "ko": "선임연구원 · SW 프로세스 개선(SPI) 및 품질보증(QA) 컨설팅 수행",
+        "en": "Senior Researcher · Led Software Process Improvement (SPI) and Quality Assurance (QA) consulting engagements"
+      }
+    },
+    {
+      "period": { "start": "2016.03", "end": "2018.05" },
+      "org": { "ko": "한빛시스템즈연구소", "en": "Hanbit Systems Lab" },
+      "description": {
+        "ko": "연구원 · 요구사항 추적성 관리(RTM) 도구 연구개발",
+        "en": "Researcher · R&D of Requirements Traceability Management (RTM) tooling"
+      }
+    }
+  ],
+  "projects": [
+    {
+      "category": { "ko": "컨설팅", "en": "Consulting" },
+      "year": "2024",
+      "period": { "start": "2024.01", "end": "2024.08" },
+      "performedFor": { "ko": "국방 SW 개발기관", "en": "Defense Software Development Agency" },
+      "name": { "ko": "요구공학 기반 SW 사업 리스크 관리체계 구축", "en": "Requirements-Engineering-Based SW Program Risk Management Framework" },
+      "role": { "ko": "PM / 컨설팅 리드", "en": "PM / Consulting Lead" }
+    },
+    {
+      "category": { "ko": "개발", "en": "Development" },
+      "year": "2023",
+      "period": { "start": "2023.02", "end": "2023.12" },
+      "performedFor": { "ko": "제조 대기업 IT부문", "en": "IT Division, Manufacturing Enterprise" },
+      "name": { "ko": "차세대 프로젝트 관리 시스템(PMS) 구축", "en": "Next-Generation Project Management System (PMS)" },
+      "role": { "ko": "아키텍트 / 개발 리드", "en": "Architect / Development Lead" }
+    },
+    {
+      "category": { "ko": "컨설팅", "en": "Consulting" },
+      "year": "2022",
+      "period": { "start": "2022.05", "end": "2022.11" },
+      "performedFor": { "ko": "공공 정보화사업단", "en": "Public Sector Informatization Agency" },
+      "name": { "ko": "요구사항 명세 표준화 및 검증 프로세스 수립", "en": "Requirements Specification Standardization & Verification Process" },
+      "role": { "ko": "요구공학 컨설턴트", "en": "Requirements Engineering Consultant" }
+    },
+    {
+      "category": { "ko": "연구", "en": "Research" },
+      "year": "2020",
+      "period": { "start": "2020.03", "end": "2020.12" },
+      "performedFor": { "ko": "산업통상자원부 R&D 과제", "en": "Ministry of Trade, Industry & Energy R&D Program" },
+      "name": { "ko": "AI 기반 요구사항 변경영향분석 모델 연구", "en": "AI-Based Requirements Change-Impact Analysis Model" },
+      "role": { "ko": "연구책임자", "en": "Principal Investigator" }
+    },
+    {
+      "category": { "ko": "개발", "en": "Development" },
+      "year": "2018",
+      "period": { "start": "2018.09", "end": "2019.06" },
+      "performedFor": { "ko": "금융 IT 계열사", "en": "Financial Group IT Affiliate" },
+      "name": { "ko": "요구사항 추적성 관리 시스템(RTM) 구축", "en": "Requirements Traceability Management (RTM) System" },
+      "role": { "ko": "개발 리드", "en": "Development Lead" }
+    }
+  ],
+  "publications": [
+    {
+      "type": { "ko": "논문", "en": "Paper" },
+      "title": { "ko": "요구공학 기반 소프트웨어 프로젝트 리스크 예측 모델에 관한 연구", "en": "A Study on Requirements-Engineering-Based Software Project Risk Prediction Models" },
+      "venue": { "ko": "한국소프트웨어공학회 논문지", "en": "Journal of the Korean Society of Software Engineering" },
+      "date": "2021"
+    },
+    {
+      "type": { "ko": "논문", "en": "Paper" },
+      "title": { "ko": "요구사항 추적성 확보를 위한 자동화 프레임워크 설계", "en": "Design of an Automation Framework for Requirements Traceability" },
+      "venue": { "ko": "국제 소프트웨어공학 학술대회(ICSE Workshop)", "en": "International Conference on Software Engineering (ICSE Workshop)" },
+      "date": "2019"
+    },
+    {
+      "type": { "ko": "특허", "en": "Patent" },
+      "title": { "ko": "프로젝트 관리 시스템 및 그 운영방법", "en": "Project Management System and Method of Operating the Same" },
+      "venue": { "ko": "등록번호 10-2021-0123456", "en": "Registration No. 10-2021-0123456" },
+      "date": "2021"
+    },
+    {
+      "type": { "ko": "특허", "en": "Patent" },
+      "title": { "ko": "요구사항 변경영향 분석 장치 및 방법", "en": "Apparatus and Method for Requirements Change-Impact Analysis" },
+      "venue": { "ko": "등록번호 10-2019-0056789", "en": "Registration No. 10-2019-0056789" },
+      "date": "2019"
+    }
+  ],
+  "awards": [
+    {
+      "date": "2023",
+      "title": { "ko": "우수연구상", "en": "Outstanding Researcher Award" },
+      "org": { "ko": "솔루션링크", "en": "SOLUTIONLINK" }
+    },
+    {
+      "date": "2021",
+      "title": { "ko": "우수논문상", "en": "Best Paper Award" },
+      "org": { "ko": "한국소프트웨어공학회", "en": "Korean Society of Software Engineering" }
+    },
+    {
+      "date": "2016",
+      "title": { "ko": "총장상 (우수 박사학위논문)", "en": "President's Award (Outstanding Doctoral Dissertation)" },
+      "org": { "ko": "한빛대학교", "en": "Hanbit University" }
+    }
+  ],
+  "skills": {
+    "technical": [
+      { "name": "Requirements Engineering", "level": { "ko": "전문가", "en": "Expert" } },
+      { "name": "UML / SysML", "level": { "ko": "숙련", "en": "Advanced" } },
+      { "name": "Project Management (PMS)", "level": { "ko": "전문가", "en": "Expert" } },
+      { "name": "Java", "level": { "ko": "숙련", "en": "Advanced" } },
+      { "name": "Python", "level": { "ko": "숙련", "en": "Advanced" } },
+      { "name": "SQL", "level": { "ko": "숙련", "en": "Advanced" } },
+      { "name": "JIRA / Confluence", "level": { "ko": "전문가", "en": "Expert" } },
+      { "name": "DOORS / ReqIF", "level": { "ko": "숙련", "en": "Advanced" } },
+      { "name": "AWS", "level": { "ko": "중급", "en": "Intermediate" } },
+      { "name": "Git", "level": { "ko": "숙련", "en": "Advanced" } }
+    ],
+    "languages": [
+      { "name": { "ko": "한국어", "en": "Korean" }, "level": { "ko": "모국어", "en": "Native" } },
+      { "name": { "ko": "영어", "en": "English" }, "level": { "ko": "비즈니스 능숙", "en": "Business Fluent" } },
+      { "name": { "ko": "일본어", "en": "Japanese" }, "level": { "ko": "기초", "en": "Basic" } }
+    ]
+  }
+}

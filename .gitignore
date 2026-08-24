@@ -1,0 +1,15 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Local tooling (if you ever add any)
+node_modules/
+__pycache__/
+*.pyc
+
+# Design reference material — not part of the deployed site
+ref/
+res/
